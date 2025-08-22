@@ -1,0 +1,184 @@
+﻿/* Simple Clean ERP Styles */
+
+/* Basic Setup */
+body {
+    background-color: #f4f4f4 !important;
+    font-family: Arial, sans-serif !important;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #333 !important;
+}
+
+.navbar-brand, .navbar-nav > li > a {
+    color: white !important;
+}
+
+/* Main Content */
+.main-content {
+    padding: 30px !important;
+    background-color: white !important;
+}
+
+/* Headers */
+h2 {
+    color: #333 !important;
+    border-bottom: 2px solid #007bff !important;
+    padding-bottom: 10px !important;
+}
+
+/* Forms - FIXED ALIGNMENT */
+.form-horizontal {
+    background: white !important;
+    padding: 30px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 5px !important;
+}
+
+.form-group {
+    margin-bottom: 20px !important;
+    clear: both !important;
+}
+
+.control-label {
+    font-weight: bold !important;
+    color: #333 !important;
+    display: block !important;
+    width: 150px !important;
+    float: left !important;
+    text-align: right !important;
+    padding-right: 15px !important;
+    padding-top: 8px !important;
+}
+
+.col-md-10 {
+    margin-left: 165px !important;
+    display: block !important;
+}
+
+/* ALL FORM INPUTS - Same Size and Alignment */
+.form-control,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="datetime-local"],
+select,
+textarea {
+    width: 100% !important;
+    max-width: 400px !important;
+    height: 40px !important;
+    padding: 8px 12px !important;
+    border: 1px solid #ccc !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    box-sizing: border-box !important;
+}
+
+    /* Textarea specific */
+    textarea.form-control {
+        height: 80px !important;
+        resize: vertical !important;
+    }
+
+    /* Focus state */
+    .form-control:focus,
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #007bff !important;
+        outline: none !important;
+        box-shadow: 0 0 5px rgba(0,123,255,0.3) !important;
+    }
+
+/* Buttons */
+.btn {
+    padding: 10px 20px !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    cursor: pointer !important;
+}
+
+.btn-primary, .btn-default {
+    background-color: #007bff !important;
+    color: white !important;
+}
+
+    .btn-primary:hover, .btn-default:hover {
+        background-color: #0056b3 !important;
+    }
+
+.btn-success {
+    background-color: #28a745 !important;
+    color: white !important;
+}
+
+.btn-danger {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+
+/* Button container */
+.form-group:last-child {
+    margin-top: 30px !important;
+    padding-top: 20px !important;
+    border-top: 1px solid #eee !important;
+}
+
+.col-md-offset-2 {
+    margin-left: 165px !important;
+}
+
+/* Tables */
+.table {
+    background: white !important;
+    border: 1px solid #ddd !important;
+}
+
+    .table thead th {
+        background-color: #333 !important;
+        color: white !important;
+        padding: 12px !important;
+    }
+
+    .table td {
+        padding: 12px !important;
+    }
+
+    .table tr:hover {
+        background-color: #f5f5f5 !important;
+    }
+
+/* Validation */
+.text-danger {
+    color: #dc3545 !important;
+    font-size: 12px !important;
+    margin-top: 5px !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .control-label {
+        float: none !important;
+        width: 100% !important;
+        text-align: left !important;
+        margin-bottom: 5px !important;
+    }
+
+    .col-md-10, .col-md-offset-2 {
+        margin-left: 0 !important;
+    }
+
+    .form-control, input, select, textarea {
+        max-width: 100% !important;
+    }
+}
+
+/* Clear floats */
+.form-group:after {
+    content: "";
+    display: table;
+    clear: both;
+}

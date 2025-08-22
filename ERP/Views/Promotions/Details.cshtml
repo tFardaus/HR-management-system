@@ -1,0 +1,58 @@
+﻿@model ERP.Models.Promotion
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Promotion</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.OldPosition)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.OldPosition)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.NewPosition)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NewPosition)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.EffectiveDate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.EffectiveDate)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Notes)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Notes)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Employee.FullName)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Employee.FullName)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.PromotionId }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

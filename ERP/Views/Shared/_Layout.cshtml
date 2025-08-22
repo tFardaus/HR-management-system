@@ -6,6 +6,7 @@
     <title>@ViewBag.Title - My ASP.NET Application</title>
     @Styles.Render("~/Content/css")
     @Scripts.Render("~/bundles/modernizr")
+    <link href="~/Content/Style.css" rel="stylesheet" />
 </head>
 <body>
     <div class="navbar navbar-inverse navbar-fixed-top">
@@ -23,7 +24,27 @@
                     <li>@Html.ActionLink("Home", "Index", "Home")</li>
                     <li>@Html.ActionLink("About", "About", "Home")</li>
                     <li>@Html.ActionLink("Contact", "Contact", "Home")</li>
+                    <li>@Html.ActionLink("Employees", "Index", "Employees")</li>
+                    <li>@Html.ActionLink("Departments", "Index", "Departments")</li>
+                    <li>@Html.ActionLink("Attendence", "Index", "AttendanceRecords")</li>
+                    <li>@Html.ActionLink("Leaves", "Index", "LeaveEntries")</li>
+                    <li>@Html.ActionLink("Promotion", "Index", "Promotions")</li>
+
                 </ul>
+
+             
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        
+                        @using (Html.BeginForm("Logout", "Account", FormMethod.Post, new { style = "display: inline;" }))
+                        {
+                            @Html.AntiForgeryToken()
+                            <input type="submit" value="Logout" class="btn btn-link" style="color: #337ab7; padding: 0; border: none; background: none;" />
+                        }
+                    </li>
+                </ul>
+
+
             </div>
         </div>
     </div>
